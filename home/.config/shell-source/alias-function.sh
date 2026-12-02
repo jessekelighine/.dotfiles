@@ -36,9 +36,10 @@ alias tmk='tmux kill-session'
 tmn () { tmux new -s "$1"; }
 
 [[ "$(hostname -s)" != ovile ]] && {
+	alias ovilem-redeo='ssh ovile'
 	alias omm='ssh -t ovile "tmux new -A -s main"'
 	alias oml='ssh ovile tmux ls'
-	alias oh='ssh ovile .local/bin/ovile-hello'
+	alias oh='ssh ovile .local/bin/hello-ovile'
 	oma () { ssh -t ovile "tmux attach ${1:+-t $1}"; }
 }
 

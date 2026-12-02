@@ -1,5 +1,6 @@
 #!/bin/zsh
 
+unset LC_CTYPE
 setopt autocd
 setopt INC_APPEND_HISTORY
 setopt HIST_IGNORE_DUPS

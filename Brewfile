@@ -6,8 +6,6 @@ tap "tw93/tap", trusted: true
 tap "visidata/vd", "https://github.com/visidata/homebrew-vd.git", trusted: true
 # Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Get/set bluetooth power and discoverable state
@@ -28,6 +26,8 @@ brew "cpdf"
 brew "xz"
 # Run arbitrary commands when files change
 brew "entr"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
@@ -122,11 +122,17 @@ cask "calibre"
 cask "claude-code"
 # Web browser
 cask "firefox"
+# IBM Plex Mono patched with Nerd Fonts developer icons
 cask "font-blex-mono-nerd-font"
+# Old-style serif typeface for Latin, Greek and Cyrillic
 cask "font-eb-garamond"
+# Handwritten typeface for Traditional Chinese and Latin
 cask "font-lxgw-wenkai-tc"
+# Sans serif typeface for Korean
 cask "font-noto-sans-cjk-kr"
+# Sans serif typeface for Traditional Chinese
 cask "font-noto-sans-cjk-tc"
+# Serif typeface for Korean
 cask "font-noto-serif-cjk-kr"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -142,6 +148,8 @@ cask "karabiner-elements"
 cask "libreoffice"
 # VPN client focusing on security
 cask "protonvpn"
+# Scientific and technical publishing system built on Pandoc
+cask "quarto"
 # PDF reader and note-taking application
 cask "skim"
 # Mesh VPN based on WireGuard

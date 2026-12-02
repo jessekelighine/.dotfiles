@@ -90,17 +90,16 @@ hs.hotkey.bind({ "cmd", "alt", "shift" }, "v", function()
 	-- Look through the clipboard history and remove any images
 	local kept, removed = {}, 0
 	for _, entry in ipairs(hs.settings.get(clipboard_key) or {}) do
-		if entry.type == "image" then
-			removed = removed + 1
-		else
+		if entry.type == "text" then
 			table.insert(kept, entry)
+		else
+			removed = removed + 1
 		end
 	end
 	-- Update the clipboard history and restart the watcher
 	hs.settings.set(clipboard_key, kept)
 	ct:start()
-	local images = removed == 1 and "image" or "images"
-	local message = ("📋 Removed %d " .. images .. " from Clipboard"):format(removed)
+	local message = ("📋 Removed %d non-text item(s) from Clipboard"):format(removed)
 	hs.alert.show(message, 0.5)
 end)
 
