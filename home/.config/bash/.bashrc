@@ -52,7 +52,7 @@ if ! shopt -oq posix && [ -f /usr/share/bash-completion/bash_completion ]; then
 fi
 
 if [[ "$(uname -s)" == Linux ]]; then
-	command -v hello-ovile >/dev/null && hello-ovile;
+	command -v salve-ovile >/dev/null && salve-ovile;
 else
 	command -v confucius-said >/dev/null && confucius-said --random
 fi
